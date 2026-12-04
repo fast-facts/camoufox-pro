@@ -48,7 +48,7 @@
 		"eslint-config-final": "^1.11.13",
 		"playwright-core": "^1.60.0",
 		"typescript": "^6.0.3",
-		"vitest": "^5.1.0"
+		"vitest": "^5.1.1"
 	},
 	"peerDependencies": {
 		"playwright-core": "*"
